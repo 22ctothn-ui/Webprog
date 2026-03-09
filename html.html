@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="js.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+    
+    <h2>💷Valuta váltó💸</h2>
+    
+    <label>Összeg (HUF):</label>
+    <input type="number" id="amount" placeholder="Pl: 10000">
+    
+    <label>Cél valuta:</label>
+    <select id="currency">
+    <option value="EUR">EUR</option>
+    <option value="USD">USD</option>
+    <option value="GBP">GBP</option>
+    </select>
+    
+    <button onclick="convert()">Váltás</button>
+    
+    <h3 id="result"></h3>
+    
+    </div>
+    
+</body>
+</html>
